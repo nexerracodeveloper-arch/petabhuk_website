@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redirecting — Petabhuk</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>
+    (function () {
+      var path = window.location.pathname || "";
+      if (/^\/room(\/|$)/i.test(path)) {
+        var target = "https://shoreline.petabhuk.com" + path + window.location.search + window.location.hash;
+        window.location.replace(target);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <main class="section" style="min-height: 100vh; display: grid; place-items: center;">
+    <div class="container" style="max-width: 560px; text-align: center;">
+      <span class="eyebrow-tag">Petabhuk</span>
+      <h1 id="status-title" style="margin: 0.4rem 0 0.8rem;">Page Not Found</h1>
+      <p id="status-desc" style="color: var(--text-muted); margin-bottom: 1.5rem;">
+        The page you requested could not be found on petabhuk.com.
+      </p>
+      <a id="fallback-link" href="/" class="btn btn-primary btn-lg">Go to Petabhuk Home</a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var path = window.location.pathname || "";
+      if (/^\/room(\/|$)/i.test(path)) {
+        var target = "https://shoreline.petabhuk.com" + path + window.location.search + window.location.hash;
+        document.getElementById("status-title").textContent = "Opening Room Portal…";
+        document.getElementById("status-desc").textContent = "Redirecting you to your hotel room QR menu.";
+        var link = document.getElementById("fallback-link");
+        link.textContent = "Continue to Room Menu";
+        link.setAttribute("href", target);
+      }
+    })();
+  </script>
+</body>
+</html>

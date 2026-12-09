@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/room/:path*",
+      "destination": "https://shoreline.petabhuk.com/room/:path*",
+      "permanent": true
+    }
+  ]
+}
