@@ -79,7 +79,7 @@
     const themeStyle = document.getElementById("theme-style")?.value || "Custom Theme";
     const rawSubdomain = document.getElementById("desired-subdomain")?.value.trim() || "";
     const cleanSubdomain = sanitizeSubdomain(rawSubdomain);
-    const subdomainText = cleanSubdomain ? `${cleanSubdomain}.petabuk.com` : "yourbrand.petabuk.com";
+    const subdomainText = cleanSubdomain ? `${cleanSubdomain}.petabhuk.com` : "yourbrand.petabhuk.com";
     const unitCount = document.getElementById("unit-count")?.value.trim() || "To be discussed";
     const customNotes = document.getElementById("custom-notes")?.value.trim() || "Standard custom branding & setup";
 

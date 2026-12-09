@@ -1,4 +1,4 @@
-# Petabhuk Static Website (`petabuk.com`)
+# Petabhuk Static Website (`petabhuk.com`)
 
 A standalone, zero-build static product and services website for **Petabhuk** — custom QR ordering and hospitality operations software.
 
@@ -17,10 +17,10 @@ python3 -m http.server 4173
 
 Then open `http://localhost:4173`.
 
-## Deployment (`petabuk.com`)
+## Deployment (`petabhuk.com`)
 Because this site is 100% static HTML/CSS/JS, connect the repository directly to:
 - **Cloudflare Pages** (Build output directory: `.`, Build command: none)
 - **Vercel** (Framework Preset: `Other`, Root Directory: `.`)
 - **Netlify** / **GitHub Pages** / any static web hosting
 
-Dedicated client deployments (e.g., `yourbrand.petabuk.com`) continue to run independently via your main application.
+Dedicated client deployments (e.g., `yourbrand.petabhuk.com`) continue to run independently via your main application.
