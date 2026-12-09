@@ -137,198 +137,24 @@
           </div>
         </div>
 
-        <!-- Interactive Multi-Scene Product Console -->
+        <!-- Hero Editorial Showcase -->
         <div class="hero-visual">
-          <div class="mockup-frame">
-            <div class="mockup-topbar">
-              <div class="mockup-bar-head">
-                <div class="mockup-dots" aria-hidden="true">
-                  <span></span><span></span><span></span>
-                </div>
-                <div class="mockup-url" id="mockup-url-bar">yourhotel.petabuk.com/room/204</div>
+          <div class="hero-showcase">
+            <img
+              src="./assets/hero-qr.jpg"
+              alt="Brushed-gold and matte-black QR ordering standee next to a smartphone displaying a custom dining menu"
+              class="hero-showcase-img"
+              width="1200"
+              height="900"
+            />
+            <div class="hero-showcase-bar">
+              <div class="showcase-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Zero-App Guest QR Experience</span>
               </div>
-              <div class="mockup-tabs" role="tablist" aria-label="Interactive software view switcher">
-                <button type="button" class="mockup-tab active" role="tab" aria-selected="true" data-view="guest">
-                  Hotel Room QR
-                </button>
-                <button type="button" class="mockup-tab" role="tab" aria-selected="false" data-view="table">
-                  Restaurant &amp; Bar
-                </button>
-                <button type="button" class="mockup-tab" role="tab" aria-selected="false" data-view="kitchen">
-                  Kitchen Live
-                </button>
-                <button type="button" class="mockup-tab" role="tab" aria-selected="false" data-view="standee">
-                  QR Studio
-                </button>
-              </div>
-            </div>
-
-            <!-- View 1: Hotel Room QR -->
-            <div class="mockup-body active" id="view-guest" role="tabpanel">
-              <div class="guest-banner">
-                <div>
-                  <span class="badge-gold">Room 204 &bull; Suite Wing</span>
-                  <h3>Your Brand Hotel &amp; Dining</h3>
-                </div>
-                <span class="status-live">Kitchen Open</span>
-              </div>
-
-              <div class="guest-categories" aria-hidden="true">
-                <span class="cat-pill active">In-Room Dining</span>
-                <span class="cat-pill">Bar &amp; Beverages</span>
-                <span class="cat-pill">Housekeeping</span>
-                <span class="cat-pill">Concierge</span>
-              </div>
-
-              <div class="guest-menu-list">
-                <div class="menu-card">
-                  <div>
-                    <div class="menu-title">Signature Chef Platter</div>
-                    <div class="menu-desc">Customized menu item with dietary tags &amp; spice preferences</div>
-                  </div>
-                  <button type="button" class="add-pill added" aria-hidden="true">Added &check;</button>
-                </div>
-                <div class="menu-card">
-                  <div>
-                    <div class="menu-title">Artisan Mocktail &amp; Bar Selection</div>
-                    <div class="menu-desc">Instant add-ons, ice/sugar notes, and room delivery</div>
-                  </div>
-                  <button type="button" class="add-pill" aria-hidden="true">+ Add</button>
-                </div>
-                <div class="menu-card">
-                  <div>
-                    <div class="menu-title">Fresh Towels / Room Cleaning / Wake-Up</div>
-                    <div class="menu-desc">1-tap amenity &amp; housekeeping dispatch for Room 204</div>
-                  </div>
-                  <button type="button" class="add-pill" aria-hidden="true">Request</button>
-                </div>
-              </div>
-
-              <div class="guest-tracker">
-                <div class="tracker-header">
-                  <span>Live Order #1042</span>
-                  <span class="tracker-status">Preparing in Kitchen</span>
-                </div>
-                <div class="tracker-steps" aria-hidden="true">
-                  <span class="done">Received</span>
-                  <span class="active">Preparing</span>
-                  <span>Delivering</span>
-                  <span>Delivered</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- View 2: Restaurant & Bar Table QR -->
-            <div class="mockup-body" id="view-table" role="tabpanel" hidden>
-              <div class="guest-banner">
-                <div>
-                  <span class="badge-gold">Table 08 &bull; Rooftop Lounge</span>
-                  <h3>Your Restaurant &amp; Bar</h3>
-                </div>
-                <span class="status-live">Table QR Active</span>
-              </div>
-              <div class="guest-categories" aria-hidden="true">
-                <span class="cat-pill active">Starters</span>
-                <span class="cat-pill">Craft Drinks</span>
-                <span class="cat-pill">Mains</span>
-                <span class="cat-pill">Desserts</span>
-              </div>
-              <div class="guest-menu-list">
-                <div class="menu-card">
-                  <div>
-                    <div class="menu-title">Wood-Fired Flatbread &amp; Dips</div>
-                    <div class="menu-desc">Routes directly to Kitchen Display Queue</div>
-                  </div>
-                  <button type="button" class="add-pill added" aria-hidden="true">2x Ordered</button>
-                </div>
-                <div class="menu-card">
-                  <div>
-                    <div class="menu-title">Citrus Basil Cooler Pitcher</div>
-                    <div class="menu-desc">Routes automatically to Bar Counter Screen</div>
-                  </div>
-                  <button type="button" class="add-pill" aria-hidden="true">+ Re-Order</button>
-                </div>
-                <div class="menu-card">
-                  <div>
-                    <div class="menu-title">Call Waiter / Request Bill</div>
-                    <div class="menu-desc">Instant table alert sent to floor captain</div>
-                  </div>
-                  <button type="button" class="add-pill" aria-hidden="true">Ping Staff</button>
-                </div>
-              </div>
-            </div>
-
-            <!-- View 3: Kitchen & Operations Live -->
-            <div class="mockup-body" id="view-kitchen" role="tabpanel" hidden>
-              <div class="kitchen-head">
-                <div>
-                  <span class="badge-gold">Staff Command Center</span>
-                  <h3>Real-Time Orders &amp; Dispatch</h3>
-                </div>
-                <span class="sound-pill">&#128276; Audio Chime ON</span>
-              </div>
-              <div class="kitchen-stats">
-                <div class="stat-box">
-                  <strong>24</strong>
-                  <span>Active QR Zones</span>
-                </div>
-                <div class="stat-box">
-                  <strong>7</strong>
-                  <span>Live Orders</span>
-                </div>
-                <div class="stat-box">
-                  <strong>1-Tap</strong>
-                  <span>Stock Toggle</span>
-                </div>
-              </div>
-              <div class="kitchen-ticket">
-                <div class="ticket-row">
-                  <strong>Room 204 &bull; Dining Order #1042</strong>
-                  <span class="ticket-badge">NEW ALERT</span>
-                </div>
-                <p>1x Signature Chef Platter &bull; 2x Fresh Juice &bull; Note: No onion</p>
-                <div class="ticket-actions" aria-hidden="true">
-                  <span class="mini-btn gold">Accept &amp; Prepare</span>
-                  <span class="mini-btn">Out for Delivery</span>
-                </div>
-              </div>
-              <div class="kitchen-ticket subtle">
-                <div class="ticket-row">
-                  <strong>Table 08 &bull; Bar Ticket #1043</strong>
-                  <span class="ticket-badge green">READY</span>
-                </div>
-                <p>1x Citrus Basil Cooler Pitcher &bull; Floor alert triggered</p>
-              </div>
-            </div>
-
-            <!-- View 4: Printable QR Standee Studio -->
-            <div class="mockup-body" id="view-standee" role="tabpanel" hidden>
-              <div class="standee-preview">
-                <div class="standee-card">
-                  <div class="standee-brand">YOUR BRAND NAME</div>
-                  <div class="standee-room">ROOM 204 / TABLE 08</div>
-                  <div class="standee-qr" aria-hidden="true">
-                    <svg viewBox="0 0 64 64" fill="none">
-                      <rect width="64" height="64" rx="6" fill="#ffffff"/>
-                      <rect x="8" y="8" width="16" height="16" rx="2" stroke="#0c0a08" stroke-width="3.5"/>
-                      <rect x="13" y="13" width="6" height="6" fill="#0c0a08"/>
-                      <rect x="40" y="8" width="16" height="16" rx="2" stroke="#0c0a08" stroke-width="3.5"/>
-                      <rect x="45" y="13" width="6" height="6" fill="#0c0a08"/>
-                      <rect x="8" y="40" width="16" height="16" rx="2" stroke="#0c0a08" stroke-width="3.5"/>
-                      <rect x="13" y="45" width="6" height="6" fill="#0c0a08"/>
-                      <path d="M29 10H35V16H29V10ZM29 21H35V29H29V21ZM10 29H19V35H10V29ZM24 29H35V35H24V29ZM40 29H54V35H40V29ZM29 40H36V47H29V40ZM41 40H48V46H41V40ZM50 40H56V56H48V50H50V40ZM29 51H43V56H29V51Z" fill="#0c0a08"/>
-                    </svg>
-                  </div>
-                  <div class="standee-note">Scan to view menu, order &amp; request services</div>
-                  <div class="standee-url">yourbrand.petabuk.com</div>
-                </div>
-                <div class="standee-specs">
-                  <span class="badge-gold">Built-In Asset Studio</span>
-                  <h4>Branded Standees &amp; Table Tents</h4>
-                  <p>
-                    Generate and download print-ready 4&times;6 / 5&times;7 acrylic standee cards, table stickers, and raw high-resolution QR codes matched to your brand identity.
-                  </p>
-                </div>
+              <div class="showcase-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                <span>Live Kitchen &amp; Room Sync</span>
               </div>
             </div>
           </div>

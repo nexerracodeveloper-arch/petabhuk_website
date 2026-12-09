@@ -42,61 +42,7 @@
       .slice(0, 24);
   };
 
-  const desiredSubdomainInput = document.getElementById("desired-subdomain");
-  const mockupUrlBar = document.getElementById("mockup-url-bar");
-  let activeMockupView = "guest";
-
-  const viewPaths = {
-    guest: "/room/204",
-    table: "/table/08",
-    kitchen: "/admin/orders",
-    standee: "/admin/qr-studio",
-  };
-
-  const getActiveBrandSlug = () => {
-    return sanitizeSubdomain(desiredSubdomainInput?.value || "") || "yourhotel";
-  };
-
-  const updateMockupUrl = () => {
-    if (!mockupUrlBar) return;
-    const slug = getActiveBrandSlug();
-    const path = viewPaths[activeMockupView] || "/room/204";
-    mockupUrlBar.textContent = `${slug}.petabuk.com${path}`;
-  };
-
-  if (desiredSubdomainInput) {
-    desiredSubdomainInput.addEventListener("input", () => {
-      updateMockupUrl();
-      updateBriefPreview();
-    });
-  }
-
-  // 4. Interactive Hero Mockup View Switcher
-  const mockupTabs = document.querySelectorAll(".mockup-tab");
-  mockupTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const targetView = tab.getAttribute("data-view");
-      if (!targetView) return;
-      activeMockupView = targetView;
-
-      mockupTabs.forEach((t) => {
-        t.classList.remove("active");
-        t.setAttribute("aria-selected", "false");
-      });
-      tab.classList.add("active");
-      tab.setAttribute("aria-selected", "true");
-
-      document.querySelectorAll(".mockup-body").forEach((panel) => {
-        const isMatch = panel.id === `view-${targetView}`;
-        panel.hidden = !isMatch;
-        panel.classList.toggle("active", isMatch);
-      });
-
-      updateMockupUrl();
-    });
-  });
-
-  // 5. Platform Explorer Tabs
+  // 4. Platform Explorer Tabs
   const explorerTabs = document.querySelectorAll(".explorer-tab");
   explorerTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
@@ -200,6 +146,4 @@
       }
     });
   }
-
-  updateMockupUrl();
 })();
